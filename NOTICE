@@ -1,0 +1,15 @@
+ADRS solvers
+Copyright 2026 Abhay Mettu
+
+This distribution contains data and adaptations from UCB-ADRS/ADRS.
+Copyright 2025 ADRS Team
+https://github.com/UCB-ADRS/ADRS/tree/2139fd86c0be3fb41c75768033fa8af5e4872c1a
+Apache License 2.0, reproduced in LICENSE.
+
+The data directory contains a normalized subset of the benchmark and the
+results described in docs/provenance.md. The Cloudcast topology adapter
+was simplified, and the scoring and workload interfaces were reimplemented.
+New code includes the search strategies, independent checks, tests, credit
+certificates and Lean proofs. Changes are described in docs/provenance.md.
+
+No affiliation with or endorsement by the upstream authors is implied.

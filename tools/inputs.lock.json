@@ -1,0 +1,25 @@
+{
+  "repository": "UCB-ADRS/ADRS",
+  "commit": "2139fd86c0be3fb41c75768033fa8af5e4872c1a",
+  "sha256": {
+    "cloudcast/broadcast.py": "a602cf398d40432d474b52d6d59e6edfb6d2b395d365d5675b4eb3fe26ab8d02",
+    "cloudcast/evaluate.py": "ab92fc589fed0962941704076b2eab47fbec3b12dc59567c516e5704e1cd90e3",
+    "cloudcast/evaluator.py": "f382b099600ad5c9fc93f9972f577216652aad678504ba3a47faa4ec07034544",
+    "cloudcast/examples/config/inter_agz.json": "e6f7de15894c79bca94907d0776c17414785e7395e0d369743022146bbc42df4",
+    "cloudcast/examples/config/inter_gaz2.json": "b40631902a840d17c8089ff93356e7b2542ca1c34e32d11c227eb8176e9bd0f9",
+    "cloudcast/examples/config/intra_aws.json": "986e7d1f1b7d7186398ac13c1c4fe499a48a164d84a4a7ca8ff17cde3198be42",
+    "cloudcast/examples/config/intra_azure.json": "ac1d872c8f90b2496bf750b1c8a2b8500b2c74b3b1d2675dc9cc25413541a49f",
+    "cloudcast/examples/config/intra_gcp.json": "a4f3293f3e973b5c682f270dca8c008a485cecd9bc440d41e4364c196211cfae",
+    "cloudcast/initial_program.py": "273b8adf8423ca2e16694c1ac21d4663dcaec44ad2377dd67425cdba3376bb6c",
+    "cloudcast/profiles/cost.csv": "b0f97b744b8f0ba464f1098975a25232f168ff8a2c12bfc09efb1c35e4453eac",
+    "cloudcast/profiles/throughput.csv": "e45ee4f0b4101bee184966aedf8efb1e83add7cb3737e172f8729eac00b19e27",
+    "cloudcast/simulator.py": "9e07bb34c3cd856acdc65232a6b8070c06c1ab89ffc2b1ed4faad2399c48dd7e",
+    "cloudcast/utils.py": "b9c759fd4de4272c5e8b832e9d8b54aac28542d883342ec73a43cd73e8a36351",
+    "prism/best_program.py": "ab294d1acce3f8cbb7b0de18e0aa00aa9a64e5abd3c5a260ba1c7b4288f4974d",
+    "prism/evaluator.py": "ee953fbf5f08f2313bdfdf2137ea6bded5ba0eb81b593e1a6c786849cb566d77",
+    "prism/initial_program.py": "4679530731916cf034bba4cac2a21413f7a6a3176cc333d3731b8305d6447042",
+    "txn_scheduling/initial_program.py": "b9f059201a2b000ad6dfee780431a28a45c27d32ab99911211cb70a16130a792",
+    "txn_scheduling/txn_simulator.py": "1a646e28f9e3561a7a566ae332bb09b526cfada6c16214d003421bbde66950f7",
+    "txn_scheduling/workloads.py": "948b67d47508b4f91ca5d35648a9d1b82dfd5ff9deaac3101c3f8808e712d2e5"
+  }
+}

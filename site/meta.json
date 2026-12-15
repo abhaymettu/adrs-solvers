@@ -1,0 +1,20 @@
+{
+  "title": "One credit short",
+  "gist": "How do you know when to stop trying to fit language models onto GPUs more efficiently? I found a short proof you can check without running the search.",
+  "summary": "Check optimal model placements on the public ADRS benchmark with exact arithmetic and Lean.",
+  "repo": "https://github.com/abhaymettu/adrs-solvers",
+  "hero_image": {
+    "light": "docs/case-22.png",
+    "alt": "At pressure 8/343, models 6 and 2 have a combined effective size of exactly 80. Their GPU holds four credits. Each of the other four holds three, for a total of sixteen."
+  },
+  "headline_numbers": [
+    {"label": "fixed placements proved optimal", "value": "50/50", "command": "python3 -m adrs placement --count"},
+    {"label": "strictly feasible groups checked", "value": "4,526", "command": "python3 -m adrs.credits"}
+  ],
+  "site": {
+    "field": "ml",
+    "group": "ml",
+    "eyebrow": "GPU placement · Integer programming · Lean",
+    "blurb": "Could rearranging the models on a set of GPUs lower the pressure on the busiest one? I found optimal placements for all 50 ADRS cases and a short proof for each. You can check one by hand."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "inter_agz": {
+    "data_vol": 300,
+    "dest_nodes": [
+      "azure:australiaeast",
+      "azure:eastasia",
+      "aws:ap-southeast-2",
+      "azure:brazilsouth",
+      "aws:sa-east-1",
+      "gcp:australia-southeast1-a"
+    ],
+    "egress_limit": {
+      "aws": 5,
+      "azure": 16,
+      "gcp": 7
+    },
+    "ingress_limit": {
+      "aws": 10,
+      "azure": 16,
+      "gcp": 16
+    },
+    "num_partitions": 10,
+    "source_node": "gcp:asia-southeast1-a"
+  },
+  "inter_gaz2": {
+    "data_vol": 300,
+    "dest_nodes": [
+      "azure:australiaeast",
+      "azure:eastasia",
+      "aws:ap-southeast-2",
+      "azure:brazilsouth",
+      "aws:sa-east-1",
+      "gcp:australia-southeast1-a",
+      "aws:us-west-2"
+    ],
+    "egress_limit": {
+      "aws": 5,
+      "azure": 16,
+      "gcp": 7
+    },
+    "ingress_limit": {
+      "aws": 10,
+      "azure": 16,
+      "gcp": 16
+    },
+    "num_partitions": 10,
+    "source_node": "gcp:asia-southeast1-a"
+  },
+  "intra_aws": {
+    "data_vol": 300,
+    "dest_nodes": [
+      "aws:me-south-1",
+      "aws:eu-south-1",
+      "aws:us-west-2",
+      "aws:us-east-1",
+      "aws:sa-east-1",
+      "aws:ap-southeast-1"
+    ],
+    "egress_limit": {
+      "aws": 5,
+      "azure": 16,
+      "gcp": 7
+    },
+    "ingress_limit": {
+      "aws": 10,
+      "azure": 16,
+      "gcp": 16
+    },
+    "num_partitions": 10,
+    "source_node": "aws:ap-northeast-1"
+  },
+  "intra_azure": {
+    "data_vol": 300,
+    "dest_nodes": [
+      "azure:westeurope",
+      "azure:westus",
+      "azure:koreacentral",
+      "azure:brazilsouth",
+      "azure:uaenorth",
+      "azure:centralindia"
+    ],
+    "egress_limit": {
+      "aws": 5,
+      "azure": 16,
+      "gcp": 7
+    },
+    "ingress_limit": {
+      "aws": 10,
+      "azure": 16,
+      "gcp": 16
+    },
+    "num_partitions": 10,
+    "source_node": "azure:australiaeast"
+  },
+  "intra_gcp": {
+    "data_vol": 300,
+    "dest_nodes": [
+      "gcp:europe-west1-b",
+      "gcp:australia-southeast1-a",
+      "gcp:us-west4-a",
+      "gcp:southamerica-east1-a",
+      "gcp:asia-southeast2-a",
+      "gcp:europe-north1-a"
+    ],
+    "egress_limit": {
+      "aws": 5,
+      "azure": 16,
+      "gcp": 7
+    },
+    "ingress_limit": {
+      "aws": 10,
+      "azure": 16,
+      "gcp": 16
+    },
+    "num_partitions": 10,
+    "source_node": "gcp:us-east1-b"
+  }
+}
