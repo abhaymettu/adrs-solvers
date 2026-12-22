@@ -1,4 +1,4 @@
-# One credit short
+# Optimal GPU placements for all 50 ADRS cases, checked in Lean
 
 I wrote a program to put language models on GPUs. Suppose I hand you the placement it found and tell you it's optimal. What would I have to send along with it to convince you?
 

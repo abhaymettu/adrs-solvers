@@ -1,6 +1,6 @@
 {
-  "title": "One credit short",
-  "gist": "How do you know when to stop trying to fit language models onto GPUs more efficiently? I found a short proof you can check without running the search.",
+  "title": "adrs-solvers",
+  "gist": "How do you know when to stop trying to fit language models onto GPUs more efficiently? For every case in a public benchmark I have a placement and a short list of whole numbers that proves nothing beats it.",
   "summary": "Check optimal model placements on the public ADRS benchmark with exact arithmetic and Lean.",
   "repo": "https://github.com/abhaymettu/adrs-solvers",
   "hero_image": {
@@ -8,13 +8,21 @@
     "alt": "At pressure 8/343, models 6 and 2 have a combined effective size of exactly 80. Their GPU holds four credits. Each of the other four holds three, for a total of sixteen."
   },
   "headline_numbers": [
-    {"label": "fixed placements proved optimal", "value": "50/50", "command": "python3 -m adrs placement --count"},
-    {"label": "strictly feasible groups checked", "value": "4,526", "command": "python3 -m adrs.credits"}
+    {
+      "label": "fixed placements proved optimal",
+      "value": "50/50",
+      "command": "python3 -m adrs placement --count"
+    },
+    {
+      "label": "strictly feasible groups checked",
+      "value": "4,526",
+      "command": "python3 -m adrs.credits"
+    }
   ],
   "site": {
     "field": "ml",
     "group": "ml",
-    "eyebrow": "GPU placement · Integer programming · Lean",
-    "blurb": "Could rearranging the models on a set of GPUs lower the pressure on the busiest one? I found optimal placements for all 50 ADRS cases and a short proof for each. You can check one by hand."
+    "eyebrow": "GPU placement · integer programming in exact fractions · Lean kernel check · Apache",
+    "blurb": "A public benchmark asks for the best way to pack language models onto GPUs. I found the optimum on 50/50 cases, where the best program published with it reaches 31. Each answer carries a small integer certificate you can check by hand, and Lean checks all of them."
   }
 }
