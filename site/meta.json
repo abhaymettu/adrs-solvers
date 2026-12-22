@@ -23,7 +23,7 @@
     "field": "ml",
     "group": "ml",
     "eyebrow": "GPU placement · integer programming in exact fractions · Lean kernel check · Apache",
-    "card": "The best program published with the benchmark reaches 31 of the 50.",
+    "card": "All 50 cases solved to optimality. The best program published with them gets 31.",
     "blurb": "A public benchmark asks for the best way to pack language models onto GPUs. I found the optimum on 50/50 cases, where the best program published with it reaches 31. Each answer carries a small integer certificate you can check by hand, and Lean checks all of them."
   }
 }
