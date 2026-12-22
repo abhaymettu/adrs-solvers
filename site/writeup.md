@@ -50,7 +50,7 @@ Allow equality and models 6 and 2 can share a GPU again. That's where I put the 
 
 I asked a linear program to price the models. I gave it every group that fit strictly below the threshold, 52 groups in this example including the empty one. Each group could cost at most one unit. I asked it to make the sum of all the prices as large as possible.
 
-If the total exceeds the number of GPUs, I have a proof. I can multiply through to get small integers and throw away the linear program. This is an old idea from [cutting stock](https://doi.org/10.1287/opre.9.6.849). It can fail if a fractional packing fits where an integer one can't.
+If the total exceeds the number of GPUs, I have a proof. I can multiply through to get small integers and throw away the linear program. This is an old idea from [Gilmore and Gomory's 1961 paper on cutting stock](https://doi.org/10.1287/opre.9.6.849), and [this overview](https://en.wikipedia.org/wiki/Cutting_stock_problem) is free to read. It can fail if a fractional packing fits where an integer one can't.
 
 I tried this on all 50 public placement problems. It worked on every one. In each certificate the total exceeds the available credits by exactly one. The [upstream program called best_program](https://github.com/UCB-ADRS/ADRS/blob/2139fd86c0be3fb41c75768033fa8af5e4872c1a/openevolve/examples/ADRS/prism/best_program.py) reached the optimum on 31 of them. My search reached it on all 50.
 
